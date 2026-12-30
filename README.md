@@ -88,6 +88,7 @@ An updated and organized reading list for illustrating the patterns of scalable,
 - [胡津铭 组织的系统学习小组](https://learn-sys.github.io/cn/)
 - [http://systemdesigns.blogspot.com/](http://systemdesigns.blogspot.com/)
 - [luanjunyi](https://luanjunyi.medium.com/the-table-of-contents-416d2240fa8e).讲述了面试可能涉及的一些细节和trade-off.
+- [OfferWoo · 系统设计项目深挖面试指南 (2026)](https://offerwoo.com/zh/blog/system-design-project-deepdive-guide-2026/)：面向后端/架构师面试拆解真实项目量化指标、并发瓶颈与技术取舍。
 
 ## [系统设计大厂面试题及思路讲解](https://github.com/xiajunhust/system-design-interview/tree/main/%E5%A4%A7%E5%8E%82%E7%B3%BB%E7%BB%9F%E8%AE%BE%E8%AE%A1%E9%9D%A2%E8%AF%95%E7%9C%9F%E9%A2%98)
 - [大厂系统设计面试步骤指引](https://github.com/xiajunhust/system-design-interview/blob/main/%E5%A4%A7%E5%8E%82%E7%B3%BB%E7%BB%9F%E8%AE%BE%E8%AE%A1%E9%9D%A2%E8%AF%95%E7%9C%9F%E9%A2%98/%E7%B3%BB%E7%BB%9F%E8%AE%BE%E8%AE%A1%E9%9D%A2%E8%AF%95%E6%AD%A5%E9%AA%A4%E6%8C%87%E5%BC%95.md)
